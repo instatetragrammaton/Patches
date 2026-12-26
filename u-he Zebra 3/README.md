@@ -18,4 +18,4 @@ The number of the folder (e.g. 20399) indicates the revision/build number. Inste
 
 Since these are effectively text files and Github loves to display text files, use the "Download raw file" icon when looking at the preset to get the proper version.
 
-![Download raw file](images/download_raw.png)
+![Download raw file](../images/download_raw.png)
